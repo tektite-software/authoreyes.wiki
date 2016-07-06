@@ -1,6 +1,6 @@
 This guide is for those wishing to contribute to Authoreyes during its early stages of development (pre v1.0.0).
 
-##### For the current development status of Authoreyes, see the Issues and [this page](#).
+##### For the current development status of Authoreyes, see the Issues and [this page](https://github.com/tektite-software/authoreyes/wiki/Current-Development-Status).
 
 ### How To Contribute
 
@@ -23,4 +23,4 @@ These are the development guidelines and goals for the v1.0.0 milestone:
 * Authorization files from apps using Declarative Authorization should (ideally) work as-is with Authoreyes.
 * Ideally, v1.0.0 should work as a drop-in replacement for Declarative Authorization, at least in terms of DSL syntax, and the ability to support model, view, and controller syntax from Declarative Authorization.
 
-##### For more information on the v1.0.0 milestone and what currently needs work, see the [Issues](https://github.com/tektite-software/authoreyes/issues), and the [Current Development Status](#) page.
+##### For more information on the v1.0.0 milestone and what currently needs work, see the [Issues](https://github.com/tektite-software/authoreyes/issues), and the [Current Development Status](https://github.com/tektite-software/authoreyes/wiki/Current-Development-Status) page.
