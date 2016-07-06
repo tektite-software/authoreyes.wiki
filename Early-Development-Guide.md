@@ -13,6 +13,7 @@ When developing Authoreyes, please observe the following guidelines:
 * All new code should be formatted according to [Rubocop](https://github.com/bbatsov/rubocop)'s guidelines for [ruby styling](https://github.com/bbatsov/ruby-style-guide).
 * The [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) includes things such as 2-space soft tabs, etc.
 * Submit pull requests to the `edge` branch.
+* __Do not__ change the version number.  Make a note of changes on the Pull Request and gem maintainers will change the version number appropriately before building and pushing to RubyGems.
 
 ### Contributing before v1.0.0
 
